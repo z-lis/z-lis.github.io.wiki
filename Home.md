@@ -11,9 +11,9 @@
 
 ![none](https://github.com/z-lis/z-lis.github.io/blob/master/%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C.PNG)
 
-* [IDEF0-диаграмма в формате .rsf](https://github.com/z-lis/z-lis.github.io/blob/master/furniture.rsf)
-
 #### Производитель использует расходные материалы для реализации заказа по производству мебели в соответствии с требованиями клиента, используя техническое оснащение.
+
+* [IDEF0-диаграмма в формате .rsf](https://github.com/z-lis/z-lis.github.io/blob/master/furniture.rsf)
 
 ### Создание диаграммы классов и диаграммы прецедентов "Производство мебели под заказ" в PLANTUML (программное средство автоматической генерации UML-диаграмм)
 
