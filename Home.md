@@ -1,4 +1,5 @@
-Welcome to the z-lis.github.io wiki!
+# Отчет по лабораторным работам
+# студент группы [ИДБ-16-05](https://github.com/stankin/design-2018/wiki/list-idb-16-05) Лисица З.А.
 
 ## Лабораторная работа №1
 
