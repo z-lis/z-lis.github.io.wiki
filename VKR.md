@@ -62,3 +62,6 @@
 ![](https://github.com/z-lis/z-lis.github.io/blob/master/plantuml%20%D1%80%D0%BE%D0%BB%D0%B5%D0%B9.png)<br>
 * [ER-диаграмма модулей](https://github.com/z-lis/z-lis.github.io/blob/master/plantuml%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9.txt)<br>
 ![](https://github.com/z-lis/z-lis.github.io/blob/master/plantuml%20%D0%BC%D0%BE%D0%B4%D1%83%D0%BB%D0%B5%D0%B9.png)<br>
+***
+## Определение числовых показателей для трудозатрат на разработку программных средств
+### Определение числа и сложности функциональных точек для модулей и хранилищ
