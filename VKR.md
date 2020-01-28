@@ -21,7 +21,7 @@
 **А5** - Обрабатывать ошибки<br>
 
 ***
-## IDF0
+## IDEF0
 ### A-0
 ![](https://github.com/z-lis/z-lis.github.io/blob/master/IDF0.png)
 ### A0
